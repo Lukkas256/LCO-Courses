@@ -1,0 +1,697 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    font-family:"Segoe UI", Arial, sans-serif;
+
+    background:#070b16;
+
+    color:white;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+
+
+/* DECORAÇÃO DE FUNDO */
+
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:500px;
+
+    height:500px;
+
+    background:#2563eb;
+
+    opacity:0.08;
+
+    border-radius:50%;
+
+    top:-220px;
+
+    right:-180px;
+
+    z-index:-1;
+
+}
+
+
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    width:420px;
+
+    height:420px;
+
+    border:2px solid rgba(59,130,246,.15);
+
+    border-radius:70% 30% 60% 40%;
+
+    bottom:-160px;
+
+    left:-130px;
+
+    z-index:-1;
+
+}
+
+
+
+
+
+
+/* HEADER */
+
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:25px 8%;
+
+    background:#0b1120;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+
+
+.logo span{
+
+    color:#3b82f6;
+
+}
+
+
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-left:25px;
+
+    font-size:16px;
+
+}
+
+
+
+
+
+
+/* TEXTOS */
+
+
+h1{
+
+    font-size:38px;
+
+    line-height:1.25;
+
+    text-align:center;
+
+}
+
+
+
+h2{
+
+    font-size:28px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+h3{
+
+    margin-bottom:15px;
+
+}
+
+
+
+p{
+
+    font-size:17px;
+
+    line-height:1.8;
+
+    color:#cbd5e1;
+
+}
+
+
+
+
+
+
+/* BOTÕES */
+
+
+button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+
+
+button:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+
+
+
+
+
+/* PÁGINA INICIAL */
+
+
+.hero{
+
+    min-height:600px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+}
+
+
+
+.hero-conteudo{
+
+    max-width:750px;
+
+}
+
+
+
+.hero h1{
+
+    font-size:42px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.descricao-home{
+
+    max-width:650px;
+
+    margin:0 auto 35px;
+
+}
+
+
+
+
+
+
+.beneficios-home,
+.como-funciona{
+
+    padding:70px 8%;
+
+    text-align:center;
+
+}
+
+
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+    margin-top:40px;
+
+}
+
+
+
+.card{
+
+    background:#111827;
+
+    padding:30px;
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+
+.passos{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.passos div{
+
+    width:260px;
+
+    background:#111827;
+
+    padding:30px;
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+
+
+/* CORREÇÃO DA PARTE FINAL DA HOME */
+
+
+.aviso{
+
+    padding:70px 20px;
+
+    text-align:center;
+
+    max-width:850px;
+
+    margin:0 auto;
+
+}
+
+
+
+.aviso h2{
+
+    text-align:center;
+
+    font-size:28px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.aviso p{
+
+    text-align:center;
+
+    max-width:750px;
+
+    margin:15px auto;
+
+    font-size:17px;
+
+    line-height:1.8;
+
+}
+
+
+
+
+
+
+
+/* COMPRA LOGIN PAGAMENTO */
+
+
+.pagina-venda,
+.pagina-compra,
+.pagina-login,
+.pagina-pagamento{
+
+    min-height:700px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:50px 20px;
+
+}
+
+
+
+.caixa-venda,
+.compra-conteudo,
+.login,
+.pagamento{
+
+    width:100%;
+
+    max-width:700px;
+
+    background:#111827;
+
+    padding:55px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+}
+
+
+
+.caixa-venda h1,
+.compra-conteudo h1,
+.login h1,
+.pagamento h1{
+
+    font-size:36px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+input{
+
+    width:100%;
+
+    padding:16px;
+
+    margin:12px 0;
+
+    border-radius:12px;
+
+    border:1px solid #334155;
+
+    background:#0f172a;
+
+    color:white;
+
+    font-size:16px;
+
+}
+
+
+
+.valor h2{
+
+    color:#3b82f6;
+
+    font-size:40px;
+
+}
+
+
+
+
+
+
+
+/* AULAS */
+
+
+.pagina-livro{
+
+    display:flex;
+
+    gap:35px;
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:60px 5%;
+
+}
+
+
+
+.menu-capitulos{
+
+    width:280px;
+
+    background:#111827;
+
+    padding:25px;
+
+    border-radius:25px;
+
+}
+
+
+
+.menu-capitulos a{
+
+    display:block;
+
+    background:#0f172a;
+
+    color:#cbd5e1;
+
+    padding:18px;
+
+    margin-top:15px;
+
+    border-radius:15px;
+
+    text-decoration:none;
+
+}
+
+
+
+.livro{
+
+    background:#f8fafc;
+
+    color:#111827;
+
+    max-width:900px;
+
+    padding:70px;
+
+    border-radius:30px;
+
+}
+
+
+
+.cabecalho-aula{
+
+    text-align:center;
+
+}
+
+
+
+.cabecalho-aula span{
+
+    color:#2563eb;
+
+    font-weight:bold;
+
+}
+
+
+
+.texto-livro p{
+
+    color:#334155;
+
+    font-size:19px;
+
+    line-height:2;
+
+    margin:25px 0;
+
+}
+
+
+
+.texto-livro h2{
+
+    color:#111827;
+
+    margin-top:50px;
+
+}
+
+
+
+.bloco-estudo,
+.atividade-modulo{
+
+    background:#e2e8f0;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    margin-top:50px;
+
+}
+
+
+
+textarea{
+
+    width:100%;
+
+    height:150px;
+
+    margin:25px 0;
+
+    padding:20px;
+
+    border-radius:15px;
+
+}
+
+
+
+
+
+
+/* FOOTER */
+
+
+footer{
+
+    text-align:center;
+
+    padding:30px;
+
+    color:#64748b;
+
+}
+
+
+
+
+
+
+@media(max-width:900px){
+
+
+header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+
+.hero h1{
+
+    font-size:32px;
+
+}
+
+
+
+.pagina-livro{
+
+    flex-direction:column;
+
+}
+
+
+
+.livro{
+
+    padding:35px;
+
+}
+
+
+
+.caixa-venda,
+.compra-conteudo,
+.login,
+.pagamento{
+
+    padding:35px;
+
+}
+
+
+}
